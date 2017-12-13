@@ -1,0 +1,2 @@
+Google Analytics on lisatud lehele. Selle lisamiseks peab sisse logima Google Analyticsi lehel ja oma WP lehele lisama plugini: "[Google Analytics by MonsterInsights](https://www.monsterinsights.com/)"
+![](https://i.gyazo.com/d26aaa05f670e6892323216b59f09f2d.png)
