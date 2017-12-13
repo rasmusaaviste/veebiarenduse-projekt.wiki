@@ -1,0 +1,1 @@
+Näidissisuks mõtlesime välja autopesula. Lehel on lühike informatsioon sellest, millega me tegeleme, mõned pildid valmistöödest ja samuti kontaktivorm, et meiega ühendust võtta.
