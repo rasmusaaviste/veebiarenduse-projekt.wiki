@@ -1,0 +1,2 @@
+Sotsiaalvõrgustiku voo lisamiseks valisime hetkel eestis tegutseva Rayth autopesula instagrami voo (näidiseks). Instagrami voo genereerimiseks oma WP lehele kasutasime pluginit: "[The Instagram Feed Pro](https://smashballoon.com/instagram-feed/)"
+![](https://i.gyazo.com/a8f122d35d44ee598e44e356ac462137.jpg)
