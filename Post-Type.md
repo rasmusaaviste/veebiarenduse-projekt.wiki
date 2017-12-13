@@ -1,0 +1,1 @@
+Kasutades plugini nimega [Gwolle Guestbook](https://wordpress.org/plugins/gwolle-gb/)
