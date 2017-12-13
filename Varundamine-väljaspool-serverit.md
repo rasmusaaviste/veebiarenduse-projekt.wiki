@@ -1,0 +1,1 @@
+Automaatseks varundamiseks väljaspool serverit kasutasime kõige populaarsemat WP-i pluginit nimega "[UpdraftPlus](https://updraftplus.com/)"
