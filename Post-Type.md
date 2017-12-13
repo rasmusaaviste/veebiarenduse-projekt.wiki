@@ -1,1 +1,1 @@
-Kasutades plugini nimega [Gwolle Guestbook](https://wordpress.org/plugins/gwolle-gb/)
+Kasutades plugini nimega [Gwolle Guestbook](https://wordpress.org/plugins/gwolle-gb/), lisasime "Meist" lehele võimaluse ka kasutajatel arvamusi kirjutada. Sel viisil kliendid leiavad sealt ka reaalsete klientide ausad arvamused ennem kui meie teenust kasutama hakkavad.
