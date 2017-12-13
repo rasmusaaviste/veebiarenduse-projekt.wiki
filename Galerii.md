@@ -1,0 +1,1 @@
+Galerii loosime "Tehtud tööd" lehele ja selle jaoks kasutasime [Photo Gallery](https://wordpress.org/plugins/photo-gallery/) plugini. Töötab ilusti ka mobiilsetel seadmetel.
